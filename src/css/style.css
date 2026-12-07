@@ -1,0 +1,30 @@
+/* Styling Kartu 3D & Slider */
+.quiz-card {
+  user-select: none;
+  touch-action: none;
+  will-change: transform;
+}
+
+/* Before-After Slider */
+.before-after-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+
+.after-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
